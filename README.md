@@ -5,9 +5,12 @@ Models being compared:
 Gemini 3.5 Flash, NVIDIA Nemotron 3 Ultra, Qwen 3.8 27B, Mistral Small 4
 
 Results: 
-Gemini3.5 Flash - Zero shot baseline: Evaluating Gemini 3.5 Flash on 1273 problems with basic zero-shot prompting, no justification. The model answered 1139/1273 correctly (89.47% accuracy)
-For zero shot baseline but asking for justification, the model's performance improved to ~91.4% accuracy, answering 1165/1273 questions correctly.  
 
-Next step: 
-- Alter prompt to Seek justification and see how it affects results
-- Evaluate basline of different models
+1) Model: Gemini 3.5 Flash-Lite
+Evaluation dataset: 1,273 test questions from MedQA-USMLE-4-options.
+Prompting techniques: 
+- Zero-shot (without justification): No example questions or answers provided, model was instructed to select the letter corresponding to the correct answer without providing an explanation. Gemini answered 1,139/1,273 questions correctly, ~ 89.47% accuracy.
+
+- Zero-shot (with justification): No example questions or answers provided, model was instructed to provide a justification with its selected answer. Gemini answered 1,165/1,273 questions correctly, achieving 91.52% accuracy with accuracy improving ~2.05% from zero shot baseline without justification. 
+
+- Few-shot (3-shot prompting): Extracted Three question + answer pairs from the training set provided in the prompt as a reference before each test question. Each reference question included the medical question, its answer options, and the correct answer. The model was  asked to answer the test question without providing a justification.
