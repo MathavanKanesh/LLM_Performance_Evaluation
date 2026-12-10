@@ -2,7 +2,7 @@
 Evaluating LLMs effectiveness at answering medical problems, evaluating reasoning and testing different prompting techniques and models. 
 
 Models being compared: 
-Gemini 3.5 Flash, NVIDIA Nemotron 3 Ultra, Qwen 3.8 27B, Mistral Small 4
+Gemini 3.5 Flash-Lite, NVIDIA Nemotron 3 Ultra, Qwen 3.8 27B, Mistral Small 4
 
 Results: 
 
