@@ -1,7 +1,8 @@
+# General correct answer counting script 
 import pandas as pd
 import re
 
-df = pd.read_csv("Gemini_3.csv")
+df = pd.read_csv("filename.csv")
 correct_count = 0
 
 for i in range(len(df)):
@@ -10,7 +11,7 @@ for i in range(len(df)):
     if(correct_answer == response):
         correct_count+=1
 
-
+print(len(df))
 print("Correct:", correct_count)
 print("Incorrect:", len(df) - correct_count)
 print("Accuracy:", correct_count / len(df) * 100)
