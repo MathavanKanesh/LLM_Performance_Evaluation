@@ -13,7 +13,11 @@ Prompting techniques:
 
 - Zero-shot (with justification): No example questions or answers provided, model was instructed to provide a justification with its selected answer. Gemini answered 1,165/1,273 questions correctly, achieving 91.52% accuracy with accuracy improving ~2.05% from zero shot baseline without justification. 
 
-- Few-shot: Extract "n" question + answer pairs from the training set provided in the prompt as a reference before each test question. Each reference question included the medical question, its answer options, and the correct answer. The model was  asked to answer the test question without providing a justification.
+- Few-shot: Extract "n" question + answer pairs from the training set provided in the prompt as a reference before each test question. Each reference question included the medical question, its answer options, and the correct answer. The model was asked to answer the test question without providing a justification.
 
-Next: Few-shot(3-shot prompting) vs Few-shot(7-shot prompting) for Gemini-3.5 Flash Lite 
-Compare when asking for justification vs no justification 
+- 3-shot prompting results: 1110 correct, 163 incorrect, ~ 87.2% accuracy 
+- 7-shot prompting results: 1130 correct, 143 incorrect, ~88.8% accuracy
+
+Relatively small increase in accuracy from 3-shot prompting to 7-shot prompting, around 1.6% but an increase nonetheless. surprisingly both fewshot prompting results were worse than zero shot prompting results, suggesting that giving a model more context doesn't necessarily increase response accuracy. 
+
+--> Next: fewshot with reasoning, then evaluate model's reasoning for incorrect answers and identify where exactly it went wrong with its reasoning. 
