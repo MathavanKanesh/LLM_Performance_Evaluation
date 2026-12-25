@@ -20,4 +20,4 @@ Prompting techniques:
 
 Relatively small increase in accuracy from 3-shot prompting to 7-shot prompting, around 1.6% but an increase nonetheless. surprisingly both fewshot prompting results were worse than zero shot prompting results, suggesting that giving a model more context doesn't necessarily increase response accuracy. 
 
---> Next: fewshot with reasoning, then evaluate model's reasoning for incorrect answers and identify where exactly it went wrong with its reasoning. 
+
