@@ -21,3 +21,6 @@ Prompting techniques:
 Relatively small increase in accuracy from 3-shot prompting to 7-shot prompting, around 1.6% but an increase nonetheless. surprisingly both fewshot prompting results were worse than zero shot prompting results, suggesting that giving a model more context doesn't necessarily increase response accuracy. 
 
 
+Limitation: Used the same 3 and 7 question reference sets across all test questions, thus performance is heavily influenced by the quality of the selected samples. 
+
+Advantage: Consistency across all trials
